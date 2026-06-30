@@ -1,0 +1,151 @@
+project:
+  name: traffic-participants-detection
+  task: object_detection
+  framework: pytorch
+  seed: 42
+
+data:
+  dataset: coco
+  raw_dir: data/raw
+  processed_dir: data/processed
+  coco_root: data/raw/coco
+  annotations_dir: data/raw/coco/annotations
+  processed_dataset_dir: data/processed/coco_traffic
+  processed_annotations_dir: data/processed/coco_traffic/annotations
+  image_size: 256
+  train:
+    source_annotation_file: instances_train2017.json
+    output_annotation_file: instances_train2017_traffic_train_subset.json
+    max_images: 1000
+  val:
+    source_annotation_file: instances_val2017.json
+    output_annotation_file: instances_val2017_traffic_val.json
+    max_images: 300
+  test:
+    source_annotation_file: instances_val2017.json
+    output_annotation_file: instances_val2017_traffic_test.json
+    max_images: 300
+  classes:
+    - name: person
+      label_ru: pedestrian
+      coco_id: 1
+    - name: bicycle
+      label_ru: bicycle
+      coco_id: 2
+    - name: car
+      label_ru: car
+      coco_id: 3
+    - name: motorcycle
+      label_ru: motorcycle
+      coco_id: 4
+    - name: bus
+      label_ru: bus
+      coco_id: 6
+    - name: truck
+      label_ru: truck
+      coco_id: 8
+  selection_policy:
+    description: >-
+      Keep images with transport target classes. Keep person-only target images
+      only when at least one road-context class is also present. Context classes
+      are used only for image selection and are not saved as training labels.
+    target_class_ids: [1, 2, 3, 4, 6, 8]
+    transport_anchor_class_ids: [2, 3, 4, 6, 8]
+    person_class_id: 1
+    person_context_class_ids: [7, 10, 11, 13, 14]
+    person_context_class_names:
+      - train
+      - traffic light
+      - fire hydrant
+      - stop sign
+      - parking meter
+
+training:
+  approach: transfer_learning
+  baseline_model: ssdlite
+  batch_size: 2
+  epochs: 3
+  learning_rate: 0.0001
+  device: cpu
+  num_workers: 0
+
+models:
+  - ssdlite
+  - faster_rcnn
+  - yolo_nano
+  - efficientdet
+  - detr
+
+model_configs:
+  ssdlite:
+    name: ssdlite320_mobilenet_v3_large
+    image_size: 256
+    batch_size: 2
+    epochs: 3
+    learning_rate: 0.0001
+    device: cpu
+    run_name: ssdlite_exp3_img256
+    pretrained: true
+    freeze_backbone: true
+    score_thresh: 0.05
+    detections_per_img: 100
+    topk_candidates: 400
+  faster_rcnn:
+    name: fasterrcnn_mobilenet_v3_large_fpn
+    image_size: 256
+    batch_size: 1
+    epochs: 3
+    learning_rate: 0.0001
+    device: cpu
+    run_name: faster_rcnn_exp3_img256
+    pretrained: true
+    freeze_backbone: true
+    score_thresh: 0.05
+    detections_per_img: 100
+  yolo_nano:
+    name: yolo_nano
+    weights: yolo11n.pt
+    fallback_weights: yolov8n.pt
+    image_size: 256
+    batch_size: 2
+    epochs: 3
+    device: cpu
+    run_name: yolo_nano_exp3_img256
+    skip_val: false
+  efficientdet:
+    name: tf_efficientdet_d0
+    image_size: 256
+    batch_size: 1
+    epochs: 3
+    learning_rate: 0.0001
+    device: cpu
+    run_name: efficientdet_exp3_img256
+    pretrained: true
+    freeze_backbone: true
+    score_thresh: 0.05
+    max_detections: 100
+  detr:
+    model_name: facebook/detr-resnet-50
+    image_size: 256
+    batch_size: 1
+    epochs: 1
+    learning_rate: 0.00001
+    device: cpu
+    run_name: detr_exp3_img256
+    pretrained: true
+    freeze_backbone: true
+    freeze_encoder: false
+    score_thresh: 0.05
+
+evaluation:
+  metrics:
+    - mAP
+    - precision
+    - recall
+    - f1_score
+    - inference_time_ms
+
+paths:
+  plots_dir: results/plots
+  logs_dir: results/logs
+  predictions_dir: results/predictions

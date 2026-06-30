@@ -1,0 +1,23 @@
+{
+  "train": [
+    "results\\dataset_analysis\\samples\\train_000000304520.jpg",
+    "results\\dataset_analysis\\samples\\train_000000185760.jpg",
+    "results\\dataset_analysis\\samples\\train_000000208927.jpg",
+    "results\\dataset_analysis\\samples\\train_000000423161.jpg",
+    "results\\dataset_analysis\\samples\\train_000000057323.jpg"
+  ],
+  "val": [
+    "results\\dataset_analysis\\samples\\val_000000254814.jpg",
+    "results\\dataset_analysis\\samples\\val_000000019109.jpg",
+    "results\\dataset_analysis\\samples\\val_000000373353.jpg",
+    "results\\dataset_analysis\\samples\\val_000000336232.jpg",
+    "results\\dataset_analysis\\samples\\val_000000458325.jpg"
+  ],
+  "test": [
+    "results\\dataset_analysis\\samples\\test_000000210273.jpg",
+    "results\\dataset_analysis\\samples\\test_000000490936.jpg",
+    "results\\dataset_analysis\\samples\\test_000000165681.jpg",
+    "results\\dataset_analysis\\samples\\test_000000266981.jpg",
+    "results\\dataset_analysis\\samples\\test_000000044590.jpg"
+  ]
+}

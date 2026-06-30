@@ -1,0 +1,108 @@
+{
+  "run_name": "efficientdet_exp2_low_lr",
+  "checkpoint_path": "results/checkpoints/efficientdet_exp2_low_lr.pt",
+  "predictions_path": "results/predictions/efficientdet_exp2_low_lr_val_predictions.json",
+  "model_info": {
+    "model": "tf_efficientdet_d0",
+    "classes": [
+      "person",
+      "bicycle",
+      "car",
+      "motorcycle",
+      "bus",
+      "truck"
+    ],
+    "num_classes": 6,
+    "total_parameters": 3830927,
+    "trainable_parameters": 235539
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train": {
+        "total_loss": 1.6694935587048532,
+        "loss_components": {
+          "box_loss": 0.009171557092893636,
+          "class_loss": 1.2109157032966613,
+          "loss": 1.6694935587048532
+        },
+        "batches": 1000,
+        "seconds": 733.8301212000079
+      },
+      "val": {
+        "total_loss": 1.519727445244789,
+        "loss_components": {
+          "box_loss": 0.008287339167048534,
+          "class_loss": 1.105360485712687,
+          "loss": 1.519727445244789
+        },
+        "batches": 300,
+        "seconds": 49.53652650001459
+      }
+    },
+    {
+      "epoch": 2,
+      "train": {
+        "total_loss": 1.462071318089962,
+        "loss_components": {
+          "box_loss": 0.008297692251566333,
+          "class_loss": 1.0471867046654224,
+          "loss": 1.462071318089962
+        },
+        "batches": 1000,
+        "seconds": 306.519397200027
+      },
+      "val": {
+        "total_loss": 1.41717433710893,
+        "loss_components": {
+          "box_loss": 0.008006645847538796,
+          "class_loss": 1.0168420417110124,
+          "loss": 1.41717433710893
+        },
+        "batches": 300,
+        "seconds": 53.23357779998332
+      }
+    },
+    {
+      "epoch": 3,
+      "train": {
+        "total_loss": 1.353213858306408,
+        "loss_components": {
+          "box_loss": 0.007780085687671089,
+          "class_loss": 0.9642095726430416,
+          "loss": 1.353213858306408
+        },
+        "batches": 1000,
+        "seconds": 314.705116200028
+      },
+      "val": {
+        "total_loss": 1.3368815317749978,
+        "loss_components": {
+          "box_loss": 0.0077919814642518756,
+          "class_loss": 0.9472824580470721,
+          "loss": 1.3368815317749978
+        },
+        "batches": 300,
+        "seconds": 48.753118099994026
+      }
+    }
+  ],
+  "metrics": {
+    "mAP": 3.6125266770155334e-05,
+    "mAP50": 0.00017776525400927447,
+    "mAP75": 2.108572519352995e-06,
+    "precision": 0.0021919471234909285,
+    "recall": 0.031660983925962005,
+    "f1_score": 0.004100041000410004,
+    "coco_detections": 29654.0,
+    "true_positives": 65.0,
+    "false_positives": 29589.0,
+    "false_negatives": 1988.0
+  },
+  "inference": {
+    "images": 300,
+    "total_predictions": 30000,
+    "avg_predictions_per_image": 100.0,
+    "avg_inference_time_seconds": 0.13081852600114266
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "run_name": "faster_rcnn_exp2_low_lr",
+  "model": "faster_rcnn",
+  "experiment": "exp2_low_lr",
+  "split": "test",
+  "selection": "best-per-model",
+  "checkpoint_path": "results/checkpoints/faster_rcnn_exp2_low_lr.pt",
+  "predictions_path": "results/predictions/faster_rcnn_exp2_low_lr_test_predictions.json",
+  "metrics": {
+    "mAP": 0.00048238931153643283,
+    "mAP50": 0.0020355944538741916,
+    "mAP75": 0.00016496939735615975,
+    "precision": 0.003857084855866829,
+    "recall": 0.01731996353691887,
+    "f1_score": 0.006309148264984227,
+    "coco_detections": 9852.0,
+    "true_positives": 38.0,
+    "false_positives": 9814.0,
+    "false_negatives": 2156.0
+  },
+  "inference": {
+    "images": 300,
+    "total_predictions": 9852,
+    "avg_predictions_per_image": 32.84,
+    "avg_inference_time_seconds": 0.11381909899937455
+  }
+}

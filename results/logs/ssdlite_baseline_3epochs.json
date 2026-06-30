@@ -1,0 +1,91 @@
+{
+  "run_name": "ssdlite_baseline_3epochs",
+  "checkpoint_path": "results/checkpoints/ssdlite_baseline_3epochs.pt",
+  "predictions_path": "results/predictions/ssdlite_baseline_3epochs_val_predictions.json",
+  "model_info": {
+    "model": "ssdlite320_mobilenet_v3_large",
+    "classes": [
+      "background",
+      "person",
+      "bicycle",
+      "car",
+      "motorcycle",
+      "bus",
+      "truck"
+    ],
+    "num_classes": 7,
+    "total_parameters": 2275820,
+    "trainable_parameters": 122364
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train": {
+        "total_loss": 8.066738204956055,
+        "loss_components": {
+          "bbox_regression": 1.4670494045317173,
+          "classification": 6.599688796043396
+        },
+        "batches": 500,
+        "seconds": 77.07459909998579
+      },
+      "val": {
+        "total_loss": 6.216217536926269,
+        "loss_components": {
+          "bbox_regression": 1.5170983932415645,
+          "classification": 4.6991191593805945
+        },
+        "batches": 150,
+        "seconds": 14.269719899981283
+      }
+    },
+    {
+      "epoch": 2,
+      "train": {
+        "total_loss": 5.482010458946228,
+        "loss_components": {
+          "bbox_regression": 1.439005673021078,
+          "classification": 4.043004785060883
+        },
+        "batches": 500,
+        "seconds": 57.64835079998011
+      },
+      "val": {
+        "total_loss": 5.344131369590759,
+        "loss_components": {
+          "bbox_regression": 1.5170983932415645,
+          "classification": 3.827032971382141
+        },
+        "batches": 150,
+        "seconds": 11.66937419999158
+      }
+    },
+    {
+      "epoch": 3,
+      "train": {
+        "total_loss": 5.06584149646759,
+        "loss_components": {
+          "bbox_regression": 1.4479507885575293,
+          "classification": 3.6178907165527345
+        },
+        "batches": 500,
+        "seconds": 51.09377709997352
+      },
+      "val": {
+        "total_loss": 5.067575127283732,
+        "loss_components": {
+          "bbox_regression": 1.5170983932415645,
+          "classification": 3.5504767306645713
+        },
+        "batches": 150,
+        "seconds": 11.598691300023347
+      }
+    }
+  ],
+  "inference": {
+    "images": 300,
+    "total_predictions": 30000,
+    "avg_predictions_per_image": 100.0,
+    "avg_inference_time_seconds": 0.03440719566734818
+  }
+}

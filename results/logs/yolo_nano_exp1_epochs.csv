@@ -1,0 +1,21 @@
+key,value
+run_name,yolo_nano_exp1_epochs
+model,yolo_nano
+weights,yolo11n.pt
+checkpoint_path,results/checkpoints/yolo_nano_exp1_epochs_best.pt
+data_yaml,data/processed/coco_traffic/data.yaml
+train_results_dir,results/ultralytics/yolo_nano_exp1_epochs
+epochs,5
+batch_size,2
+learning_rate,
+image_size,320
+device,cpu
+seed,42
+train_seconds,1112.8109374000342
+fraction,
+skip_train,False
+skip_val,False
+val_metrics,"{""metrics/precision(B)"": 0.32842177039669845, ""metrics/recall(B)"": 0.31660746782546845, ""metrics/mAP50(B)"": 0.2520774264836784, ""metrics/mAP50-95(B)"": 0.14433430776825878, ""fitness"": 0.15510861963980074}"
+inference,"{""images"": 300, ""total_predictions"": 1269, ""avg_predictions_per_image"": 4.23, ""avg_inference_time_seconds"": 0.06681421566735177}"
+predictions_path,results/predictions/yolo_nano_exp1_epochs_val_predictions.json
+export_summary,"{""data_yaml"": ""data\\processed\\coco_traffic\\data.yaml"", ""splits"": [{""split"": ""train"", ""images"": 1000, ""label_files"": 1000, ""annotations"": 7456, ""skipped_annotations"": 0, ""labels_dir"": ""data\\processed\\coco_traffic\\labels\\train""}, {""split"": ""val"", ""images"": 300, ""label_files"": 300, ""annotations"": 2053, ""skipped_annotations"": 0, ""labels_dir"": ""data\\processed\\coco_traffic\\labels\\val""}, {""split"": ""test"", ""images"": 300, ""label_files"": 300, ""annotations"": 2194, ""skipped_annotations"": 0, ""labels_dir"": ""data\\processed\\coco_traffic\\labels\\test""}]}"

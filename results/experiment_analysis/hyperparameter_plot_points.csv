@@ -1,0 +1,61 @@
+experiment,model,model_display,run_name,parameter,parameter_value,metric,metric_value
+baseline,detr,DETR,detr_baseline_1epoch,epochs,1.0,mAP,0.010176129703333411
+baseline,detr,DETR,detr_baseline_1epoch,learning_rate,1e-05,mAP,0.010176129703333411
+baseline,detr,DETR,detr_baseline_1epoch,image_size,320.0,mAP,0.010176129703333411
+exp1_epochs,detr,DETR,detr_exp1_epochs,epochs,2.0,mAP,0.017031422535323113
+exp1_epochs,detr,DETR,detr_exp1_epochs,learning_rate,1e-05,mAP,0.017031422535323113
+exp1_epochs,detr,DETR,detr_exp1_epochs,image_size,320.0,mAP,0.017031422535323113
+exp2_low_lr,detr,DETR,detr_exp2_low_lr,epochs,1.0,mAP,0.004798836598715303
+exp2_low_lr,detr,DETR,detr_exp2_low_lr,learning_rate,5e-06,mAP,0.004798836598715303
+exp2_low_lr,detr,DETR,detr_exp2_low_lr,image_size,320.0,mAP,0.004798836598715303
+exp3_img256,detr,DETR,detr_exp3_img256,epochs,1.0,mAP,0.005748697917335432
+exp3_img256,detr,DETR,detr_exp3_img256,learning_rate,1e-05,mAP,0.005748697917335432
+exp3_img256,detr,DETR,detr_exp3_img256,image_size,256.0,mAP,0.005748697917335432
+baseline,efficientdet,EfficientDet,efficientdet_baseline_3epochs,epochs,3.0,mAP,4.3610472252912595e-05
+baseline,efficientdet,EfficientDet,efficientdet_baseline_3epochs,learning_rate,0.0001,mAP,4.3610472252912595e-05
+baseline,efficientdet,EfficientDet,efficientdet_baseline_3epochs,image_size,320.0,mAP,4.3610472252912595e-05
+exp1_epochs,efficientdet,EfficientDet,efficientdet_exp1_epochs,epochs,5.0,mAP,8.343642653527533e-05
+exp1_epochs,efficientdet,EfficientDet,efficientdet_exp1_epochs,learning_rate,0.0001,mAP,8.343642653527533e-05
+exp1_epochs,efficientdet,EfficientDet,efficientdet_exp1_epochs,image_size,320.0,mAP,8.343642653527533e-05
+exp2_low_lr,efficientdet,EfficientDet,efficientdet_exp2_low_lr,epochs,3.0,mAP,3.6125266770155334e-05
+exp2_low_lr,efficientdet,EfficientDet,efficientdet_exp2_low_lr,learning_rate,5e-05,mAP,3.6125266770155334e-05
+exp2_low_lr,efficientdet,EfficientDet,efficientdet_exp2_low_lr,image_size,320.0,mAP,3.6125266770155334e-05
+exp3_img256,efficientdet,EfficientDet,efficientdet_exp3_img256,epochs,3.0,mAP,3.5834607271789525e-05
+exp3_img256,efficientdet,EfficientDet,efficientdet_exp3_img256,learning_rate,0.0001,mAP,3.5834607271789525e-05
+exp3_img256,efficientdet,EfficientDet,efficientdet_exp3_img256,image_size,256.0,mAP,3.5834607271789525e-05
+baseline,faster_rcnn,Faster R-CNN,faster_rcnn_baseline_3epochs,epochs,3.0,mAP,0.0006404147965745764
+baseline,faster_rcnn,Faster R-CNN,faster_rcnn_baseline_3epochs,learning_rate,0.0001,mAP,0.0006404147965745764
+baseline,faster_rcnn,Faster R-CNN,faster_rcnn_baseline_3epochs,image_size,320.0,mAP,0.0006404147965745764
+exp1_epochs,faster_rcnn,Faster R-CNN,faster_rcnn_exp1_epochs,epochs,5.0,mAP,0.00039603161641033074
+exp1_epochs,faster_rcnn,Faster R-CNN,faster_rcnn_exp1_epochs,learning_rate,0.0001,mAP,0.00039603161641033074
+exp1_epochs,faster_rcnn,Faster R-CNN,faster_rcnn_exp1_epochs,image_size,320.0,mAP,0.00039603161641033074
+exp2_low_lr,faster_rcnn,Faster R-CNN,faster_rcnn_exp2_low_lr,epochs,3.0,mAP,0.0006954278171682829
+exp2_low_lr,faster_rcnn,Faster R-CNN,faster_rcnn_exp2_low_lr,learning_rate,5e-05,mAP,0.0006954278171682829
+exp2_low_lr,faster_rcnn,Faster R-CNN,faster_rcnn_exp2_low_lr,image_size,320.0,mAP,0.0006954278171682829
+exp3_img256,faster_rcnn,Faster R-CNN,faster_rcnn_exp3_img256,epochs,3.0,mAP,0.0002199878958665408
+exp3_img256,faster_rcnn,Faster R-CNN,faster_rcnn_exp3_img256,learning_rate,0.0001,mAP,0.0002199878958665408
+exp3_img256,faster_rcnn,Faster R-CNN,faster_rcnn_exp3_img256,image_size,256.0,mAP,0.0002199878958665408
+baseline,ssdlite,SSDLite,ssdlite_baseline_3epochs,epochs,3.0,mAP,8.75352200396713e-05
+baseline,ssdlite,SSDLite,ssdlite_baseline_3epochs,learning_rate,0.0001,mAP,8.75352200396713e-05
+baseline,ssdlite,SSDLite,ssdlite_baseline_3epochs,image_size,320.0,mAP,8.75352200396713e-05
+exp1_epochs,ssdlite,SSDLite,ssdlite_exp1_epochs,epochs,5.0,mAP,0.00014150588993567078
+exp1_epochs,ssdlite,SSDLite,ssdlite_exp1_epochs,learning_rate,0.0001,mAP,0.00014150588993567078
+exp1_epochs,ssdlite,SSDLite,ssdlite_exp1_epochs,image_size,320.0,mAP,0.00014150588993567078
+exp2_low_lr,ssdlite,SSDLite,ssdlite_exp2_low_lr,epochs,3.0,mAP,5.8002865810331766e-05
+exp2_low_lr,ssdlite,SSDLite,ssdlite_exp2_low_lr,learning_rate,5e-05,mAP,5.8002865810331766e-05
+exp2_low_lr,ssdlite,SSDLite,ssdlite_exp2_low_lr,image_size,320.0,mAP,5.8002865810331766e-05
+exp3_img256,ssdlite,SSDLite,ssdlite_exp3_img256,epochs,3.0,mAP,4.660720325126267e-05
+exp3_img256,ssdlite,SSDLite,ssdlite_exp3_img256,learning_rate,0.0001,mAP,4.660720325126267e-05
+exp3_img256,ssdlite,SSDLite,ssdlite_exp3_img256,image_size,256.0,mAP,4.660720325126267e-05
+baseline,yolo_nano,YOLO Nano,yolo_nano_baseline_3epochs,epochs,3.0,mAP,0.1362515569878129
+baseline,yolo_nano,YOLO Nano,yolo_nano_baseline_3epochs,learning_rate,0.01,mAP,0.1362515569878129
+baseline,yolo_nano,YOLO Nano,yolo_nano_baseline_3epochs,image_size,320.0,mAP,0.1362515569878129
+exp1_epochs,yolo_nano,YOLO Nano,yolo_nano_exp1_epochs,epochs,5.0,mAP,0.14433430776825878
+exp1_epochs,yolo_nano,YOLO Nano,yolo_nano_exp1_epochs,learning_rate,0.01,mAP,0.14433430776825878
+exp1_epochs,yolo_nano,YOLO Nano,yolo_nano_exp1_epochs,image_size,320.0,mAP,0.14433430776825878
+exp2_low_lr,yolo_nano,YOLO Nano,yolo_nano_exp2_low_lr,epochs,3.0,mAP,0.1362515569878129
+exp2_low_lr,yolo_nano,YOLO Nano,yolo_nano_exp2_low_lr,learning_rate,5e-05,mAP,0.1362515569878129
+exp2_low_lr,yolo_nano,YOLO Nano,yolo_nano_exp2_low_lr,image_size,320.0,mAP,0.1362515569878129
+exp3_img256,yolo_nano,YOLO Nano,yolo_nano_exp3_img256,epochs,3.0,mAP,0.10041216704970288
+exp3_img256,yolo_nano,YOLO Nano,yolo_nano_exp3_img256,learning_rate,0.01,mAP,0.10041216704970288
+exp3_img256,yolo_nano,YOLO Nano,yolo_nano_exp3_img256,image_size,256.0,mAP,0.10041216704970288

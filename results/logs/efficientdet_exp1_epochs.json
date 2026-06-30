@@ -1,0 +1,154 @@
+{
+  "run_name": "efficientdet_exp1_epochs",
+  "checkpoint_path": "results/checkpoints/efficientdet_exp1_epochs.pt",
+  "predictions_path": "results/predictions/efficientdet_exp1_epochs_val_predictions.json",
+  "model_info": {
+    "model": "tf_efficientdet_d0",
+    "classes": [
+      "person",
+      "bicycle",
+      "car",
+      "motorcycle",
+      "bus",
+      "truck"
+    ],
+    "num_classes": 6,
+    "total_parameters": 3830927,
+    "trainable_parameters": 235539
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train": {
+        "total_loss": 1.5832500931024551,
+        "loss_components": {
+          "box_loss": 0.00895914872791036,
+          "class_loss": 1.135292656004429,
+          "loss": 1.5832500931024551
+        },
+        "batches": 1000,
+        "seconds": 525.8471951999818
+      },
+      "val": {
+        "total_loss": 1.4262043562531472,
+        "loss_components": {
+          "box_loss": 0.008103275178000332,
+          "class_loss": 1.0210405963659286,
+          "loss": 1.4262043562531472
+        },
+        "batches": 300,
+        "seconds": 47.85790760000236
+      }
+    },
+    {
+      "epoch": 2,
+      "train": {
+        "total_loss": 1.3445880821943283,
+        "loss_components": {
+          "box_loss": 0.007924218153202673,
+          "class_loss": 0.948377173781395,
+          "loss": 1.3445880821943283
+        },
+        "batches": 1000,
+        "seconds": 315.2534030000097
+      },
+      "val": {
+        "total_loss": 1.3009145266811053,
+        "loss_components": {
+          "box_loss": 0.007771815687107543,
+          "class_loss": 0.912323740919431,
+          "loss": 1.3009145266811053
+        },
+        "batches": 300,
+        "seconds": 47.310207700007595
+      }
+    },
+    {
+      "epoch": 3,
+      "train": {
+        "total_loss": 1.218755629748106,
+        "loss_components": {
+          "box_loss": 0.0073709994662058305,
+          "class_loss": 0.8502056559324265,
+          "loss": 1.218755629748106
+        },
+        "batches": 1000,
+        "seconds": 374.6672917000251
+      },
+      "val": {
+        "total_loss": 1.2087023205558458,
+        "loss_components": {
+          "box_loss": 0.007542179550121849,
+          "class_loss": 0.8315933451056481,
+          "loss": 1.2087023205558458
+        },
+        "batches": 300,
+        "seconds": 51.08240579999983
+      }
+    },
+    {
+      "epoch": 4,
+      "train": {
+        "total_loss": 1.1384536400735379,
+        "loss_components": {
+          "box_loss": 0.007025047921430086,
+          "class_loss": 0.7872012438774109,
+          "loss": 1.1384536400735379
+        },
+        "batches": 1000,
+        "seconds": 322.81948619999457
+      },
+      "val": {
+        "total_loss": 1.1597612781325977,
+        "loss_components": {
+          "box_loss": 0.007356300017369601,
+          "class_loss": 0.7919462816913923,
+          "loss": 1.1597612781325977
+        },
+        "batches": 300,
+        "seconds": 46.45393869996769
+      }
+    },
+    {
+      "epoch": 5,
+      "train": {
+        "total_loss": 1.0787066982388496,
+        "loss_components": {
+          "box_loss": 0.006709000606875634,
+          "class_loss": 0.7432566691040993,
+          "loss": 1.0787066982388496
+        },
+        "batches": 1000,
+        "seconds": 301.3756659000064
+      },
+      "val": {
+        "total_loss": 1.1360644100109736,
+        "loss_components": {
+          "box_loss": 0.007471262540590639,
+          "class_loss": 0.7625012865662575,
+          "loss": 1.1360644100109736
+        },
+        "batches": 300,
+        "seconds": 48.10434019996319
+      }
+    }
+  ],
+  "metrics": {
+    "mAP": 8.343642653527533e-05,
+    "mAP50": 0.00045464547852109725,
+    "mAP75": 7.538392095070071e-06,
+    "precision": 0.003397233681145353,
+    "recall": 0.040915733073550904,
+    "f1_score": 0.006273572575525598,
+    "coco_detections": 24726.0,
+    "true_positives": 84.0,
+    "false_positives": 24642.0,
+    "false_negatives": 1969.0
+  },
+  "inference": {
+    "images": 300,
+    "total_predictions": 30000,
+    "avg_predictions_per_image": 100.0,
+    "avg_inference_time_seconds": 0.12294556033448316
+  }
+}

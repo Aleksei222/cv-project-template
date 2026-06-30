@@ -1,0 +1,103 @@
+{
+  "run_name": "ssdlite_exp3_img256",
+  "checkpoint_path": "results/checkpoints/ssdlite_exp3_img256.pt",
+  "predictions_path": "results/predictions/ssdlite_exp3_img256_val_predictions.json",
+  "model_info": {
+    "model": "ssdlite320_mobilenet_v3_large",
+    "classes": [
+      "background",
+      "person",
+      "bicycle",
+      "car",
+      "motorcycle",
+      "bus",
+      "truck"
+    ],
+    "num_classes": 7,
+    "total_parameters": 2275820,
+    "trainable_parameters": 122364
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train": {
+        "total_loss": 8.134864239692687,
+        "loss_components": {
+          "bbox_regression": 1.5445932863354683,
+          "classification": 6.590270956039428
+        },
+        "batches": 500,
+        "seconds": 83.46975009999005
+      },
+      "val": {
+        "total_loss": 6.27318647702535,
+        "loss_components": {
+          "bbox_regression": 1.5848508778214454,
+          "classification": 4.68833559513092
+        },
+        "batches": 150,
+        "seconds": 18.46149949997198
+      }
+    },
+    {
+      "epoch": 2,
+      "train": {
+        "total_loss": 5.549999939918518,
+        "loss_components": {
+          "bbox_regression": 1.5096106837242842,
+          "classification": 4.0403892478942875
+        },
+        "batches": 500,
+        "seconds": 84.411156999995
+      },
+      "val": {
+        "total_loss": 5.413914502461751,
+        "loss_components": {
+          "bbox_regression": 1.5848508778214454,
+          "classification": 3.829063582420349
+        },
+        "batches": 150,
+        "seconds": 18.678168300015386
+      }
+    },
+    {
+      "epoch": 3,
+      "train": {
+        "total_loss": 5.135740046977997,
+        "loss_components": {
+          "bbox_regression": 1.5095526868999005,
+          "classification": 3.62618736743927
+        },
+        "batches": 500,
+        "seconds": 105.72744930000044
+      },
+      "val": {
+        "total_loss": 5.144240991274516,
+        "loss_components": {
+          "bbox_regression": 1.5848508778214454,
+          "classification": 3.559390099843343
+        },
+        "batches": 150,
+        "seconds": 18.87136280001141
+      }
+    }
+  ],
+  "metrics": {
+    "mAP": 4.660720325126267e-05,
+    "mAP50": 9.334619545203499e-05,
+    "mAP75": 6.022500060225e-06,
+    "precision": 0.0007333333333333333,
+    "recall": 0.00535801266439357,
+    "f1_score": 0.001290095584354659,
+    "coco_detections": 15000.0,
+    "true_positives": 11.0,
+    "false_positives": 14989.0,
+    "false_negatives": 2042.0
+  },
+  "inference": {
+    "images": 300,
+    "total_predictions": 30000,
+    "avg_predictions_per_image": 100.0,
+    "avg_inference_time_seconds": 0.04660629933156694
+  }
+}

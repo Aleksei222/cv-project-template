@@ -1,0 +1,64 @@
+{
+  "run_name": "detr_baseline_1epoch",
+  "checkpoint_path": "results/checkpoints/detr_baseline_1epoch.pt",
+  "predictions_path": "results/predictions/detr_baseline_1epoch_val_predictions.json",
+  "model_info": {
+    "model": "facebook/detr-resnet-50",
+    "classes": [
+      "person",
+      "bicycle",
+      "car",
+      "motorcycle",
+      "bus",
+      "truck"
+    ],
+    "num_classes": 6,
+    "total_parameters": 41502923,
+    "trainable_parameters": 18048011
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train": {
+        "total_loss": 2.58428096807003,
+        "loss_components": {
+          "cardinality_error": 19.882,
+          "loss_bbox": 0.0661817310322076,
+          "loss_ce": 1.4323932371437549,
+          "loss_giou": 0.4104895355813205
+        },
+        "batches": 1000,
+        "seconds": 626.3891714999918
+      },
+      "val": {
+        "total_loss": 2.2316679628690084,
+        "loss_components": {
+          "cardinality_error": 6.843333333333334,
+          "loss_bbox": 0.061985871183375514,
+          "loss_ce": 1.118351747393608,
+          "loss_giou": 0.4016934296116233
+        },
+        "batches": 300,
+        "seconds": 97.33883899997454
+      }
+    }
+  ],
+  "metrics": {
+    "mAP": 0.010176129703333411,
+    "mAP50": 0.02616193931109385,
+    "mAP75": 0.006384893325553448,
+    "precision": 0.031,
+    "recall": 0.2264978080857282,
+    "f1_score": 0.05453585879317422,
+    "coco_detections": 15000.0,
+    "true_positives": 465.0,
+    "false_positives": 14535.0,
+    "false_negatives": 1588.0
+  },
+  "inference": {
+    "images": 300,
+    "total_predictions": 15000,
+    "avg_predictions_per_image": 50.0,
+    "avg_inference_time_seconds": 0.3018808536664195
+  }
+}

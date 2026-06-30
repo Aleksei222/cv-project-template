@@ -1,0 +1,89 @@
+{
+  "run_name": "detr_exp1_epochs",
+  "checkpoint_path": "results/checkpoints/detr_exp1_epochs.pt",
+  "predictions_path": "results/predictions/detr_exp1_epochs_val_predictions.json",
+  "model_info": {
+    "model": "facebook/detr-resnet-50",
+    "classes": [
+      "person",
+      "bicycle",
+      "car",
+      "motorcycle",
+      "bus",
+      "truck"
+    ],
+    "num_classes": 6,
+    "total_parameters": 41502923,
+    "trainable_parameters": 18048011
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train": {
+        "total_loss": 2.58428096807003,
+        "loss_components": {
+          "cardinality_error": 19.882,
+          "loss_bbox": 0.0661817310322076,
+          "loss_ce": 1.4323932371437549,
+          "loss_giou": 0.4104895355813205
+        },
+        "batches": 1000,
+        "seconds": 621.7194667999865
+      },
+      "val": {
+        "total_loss": 2.2316679628690084,
+        "loss_components": {
+          "cardinality_error": 6.843333333333334,
+          "loss_bbox": 0.061985871183375514,
+          "loss_ce": 1.118351747393608,
+          "loss_giou": 0.4016934296116233
+        },
+        "batches": 300,
+        "seconds": 99.94800460000988
+      }
+    },
+    {
+      "epoch": 2,
+      "train": {
+        "total_loss": 2.2011288453936575,
+        "loss_components": {
+          "cardinality_error": 7.324,
+          "loss_bbox": 0.06323445299360901,
+          "loss_ce": 1.0755776047110557,
+          "loss_giou": 0.4046894881054759
+        },
+        "batches": 1000,
+        "seconds": 612.8012894000276
+      },
+      "val": {
+        "total_loss": 2.166469786167145,
+        "loss_components": {
+          "cardinality_error": 6.433333333333334,
+          "loss_bbox": 0.06444444969606897,
+          "loss_ce": 1.0256258968512217,
+          "loss_giou": 0.4093108191837867
+        },
+        "batches": 300,
+        "seconds": 66.8462920000311
+      }
+    }
+  ],
+  "metrics": {
+    "mAP": 0.017031422535323113,
+    "mAP50": 0.04632119117521843,
+    "mAP75": 0.009436153474461554,
+    "precision": 0.038933333333333334,
+    "recall": 0.28446176327325867,
+    "f1_score": 0.06849234738755645,
+    "coco_detections": 15000.0,
+    "true_positives": 584.0,
+    "false_positives": 14416.0,
+    "false_negatives": 1469.0
+  },
+  "inference": {
+    "images": 300,
+    "total_predictions": 15000,
+    "avg_predictions_per_image": 50.0,
+    "avg_inference_time_seconds": 0.24142704766709358
+  }
+}

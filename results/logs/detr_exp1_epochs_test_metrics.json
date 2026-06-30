@@ -1,0 +1,27 @@
+{
+  "run_name": "detr_exp1_epochs",
+  "model": "detr",
+  "experiment": "exp1_epochs",
+  "split": "test",
+  "selection": "best-per-model",
+  "checkpoint_path": "results/checkpoints/detr_exp1_epochs.pt",
+  "predictions_path": "results/predictions/detr_exp1_epochs_test_predictions.json",
+  "metrics": {
+    "mAP": 0.013537222906049206,
+    "mAP50": 0.037590562941450925,
+    "mAP75": 0.0074141527820959195,
+    "precision": 0.038,
+    "recall": 0.25979945305378305,
+    "f1_score": 0.06630219844131675,
+    "coco_detections": 15000.0,
+    "true_positives": 570.0,
+    "false_positives": 14430.0,
+    "false_negatives": 1624.0
+  },
+  "inference": {
+    "images": 300,
+    "total_predictions": 15000,
+    "avg_predictions_per_image": 50.0,
+    "avg_inference_time_seconds": 0.3166309349995572
+  }
+}

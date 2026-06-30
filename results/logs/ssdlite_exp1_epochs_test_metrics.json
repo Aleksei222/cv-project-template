@@ -1,0 +1,27 @@
+{
+  "run_name": "ssdlite_exp1_epochs",
+  "model": "ssdlite",
+  "experiment": "exp1_epochs",
+  "split": "test",
+  "selection": "best-per-model",
+  "checkpoint_path": "results/checkpoints/ssdlite_exp1_epochs.pt",
+  "predictions_path": "results/predictions/ssdlite_exp1_epochs_test_predictions.json",
+  "metrics": {
+    "mAP": 0.00016972223504954057,
+    "mAP50": 0.0010657836326832346,
+    "mAP75": 3.639486135860146e-05,
+    "precision": 0.0029333333333333334,
+    "recall": 0.040109389243391066,
+    "f1_score": 0.0054668571783562155,
+    "coco_detections": 30000.0,
+    "true_positives": 88.0,
+    "false_positives": 29912.0,
+    "false_negatives": 2106.0
+  },
+  "inference": {
+    "images": 300,
+    "total_predictions": 30000,
+    "avg_predictions_per_image": 100.0,
+    "avg_inference_time_seconds": 0.05603280333220027
+  }
+}

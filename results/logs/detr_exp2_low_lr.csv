@@ -1,0 +1,2 @@
+epoch,train_total_loss,val_total_loss,train_batches,val_batches,train_seconds,val_seconds
+1,2.8177682366371153,2.457558801174164,1000,300,634.4111840999685,101.00643949996447

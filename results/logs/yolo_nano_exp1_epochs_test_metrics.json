@@ -1,0 +1,27 @@
+{
+  "run_name": "yolo_nano_exp1_epochs",
+  "model": "yolo_nano",
+  "experiment": "exp1_epochs",
+  "split": "test",
+  "selection": "best-per-model",
+  "checkpoint_path": "results/checkpoints/yolo_nano_exp1_epochs_best.pt",
+  "predictions_path": "results/predictions/yolo_nano_exp1_epochs_test_predictions.json",
+  "metrics": {
+    "mAP": 0.10348752632397511,
+    "mAP50": 0.1587426749212504,
+    "mAP75": 0.10742731209539341,
+    "precision": 0.4616588419405321,
+    "recall": 0.2689152233363719,
+    "f1_score": 0.33986175115207373,
+    "coco_detections": 1278.0,
+    "true_positives": 590.0,
+    "false_positives": 688.0,
+    "false_negatives": 1604.0
+  },
+  "inference": {
+    "images": 300,
+    "total_predictions": 1278,
+    "avg_predictions_per_image": 4.26,
+    "avg_inference_time_seconds": 0.047812968000265146
+  }
+}

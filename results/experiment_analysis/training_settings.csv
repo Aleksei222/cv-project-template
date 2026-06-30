@@ -1,0 +1,21 @@
+run_name,experiment,model,model_display,epochs,batch_size,image_size,learning_rate,freeze_backbone,pretrained,optimizer,device,log_path
+detr_baseline_1epoch,baseline,detr,DETR,1,1,320,1e-05,True,True,AdamW,cpu,results/logs/detr_baseline_1epoch.json
+detr_exp1_epochs,exp1_epochs,detr,DETR,2,1,320,1e-05,True,True,AdamW,cpu,results/logs/detr_exp1_epochs.json
+detr_exp2_low_lr,exp2_low_lr,detr,DETR,1,1,320,1e-05,True,True,AdamW,cpu,results/logs/detr_exp2_low_lr.json
+detr_exp3_img256,exp3_img256,detr,DETR,1,1,320,1e-05,True,True,AdamW,cpu,results/logs/detr_exp3_img256.json
+efficientdet_baseline_3epochs,baseline,efficientdet,EfficientDet,3,1,320,0.0001,True,True,AdamW,cpu,results/logs/efficientdet_baseline_3epochs.json
+efficientdet_exp1_epochs,exp1_epochs,efficientdet,EfficientDet,5,1,320,0.0001,True,True,AdamW,cpu,results/logs/efficientdet_exp1_epochs.json
+efficientdet_exp2_low_lr,exp2_low_lr,efficientdet,EfficientDet,3,1,320,0.0001,True,True,AdamW,cpu,results/logs/efficientdet_exp2_low_lr.json
+efficientdet_exp3_img256,exp3_img256,efficientdet,EfficientDet,3,1,320,0.0001,True,True,AdamW,cpu,results/logs/efficientdet_exp3_img256.json
+faster_rcnn_baseline_3epochs,baseline,faster_rcnn,Faster R-CNN,3,1,320,0.0001,True,True,AdamW,cpu,results/logs/faster_rcnn_baseline_3epochs.json
+faster_rcnn_exp1_epochs,exp1_epochs,faster_rcnn,Faster R-CNN,5,1,320,0.0001,True,True,AdamW,cpu,results/logs/faster_rcnn_exp1_epochs.json
+faster_rcnn_exp2_low_lr,exp2_low_lr,faster_rcnn,Faster R-CNN,3,1,320,0.0001,True,True,AdamW,cpu,results/logs/faster_rcnn_exp2_low_lr.json
+faster_rcnn_exp3_img256,exp3_img256,faster_rcnn,Faster R-CNN,3,1,320,0.0001,True,True,AdamW,cpu,results/logs/faster_rcnn_exp3_img256.json
+ssdlite_baseline_3epochs,baseline,ssdlite,SSDLite,3,2,320,0.0001,True,True,AdamW,cpu,results/logs/ssdlite_baseline_3epochs.json
+ssdlite_exp1_epochs,exp1_epochs,ssdlite,SSDLite,5,2,320,0.0001,True,True,AdamW,cpu,results/logs/ssdlite_exp1_epochs.json
+ssdlite_exp2_low_lr,exp2_low_lr,ssdlite,SSDLite,3,2,320,0.0001,True,True,AdamW,cpu,results/logs/ssdlite_exp2_low_lr.json
+ssdlite_exp3_img256,exp3_img256,ssdlite,SSDLite,3,2,320,0.0001,True,True,AdamW,cpu,results/logs/ssdlite_exp3_img256.json
+yolo_nano_baseline_3epochs,baseline,yolo_nano,YOLO Nano,3,2,320,,,True,Ultralytics auto,cpu,results/logs/yolo_nano_baseline_3epochs.json
+yolo_nano_exp1_epochs,exp1_epochs,yolo_nano,YOLO Nano,5,2,320,,,True,Ultralytics auto,cpu,results/logs/yolo_nano_exp1_epochs.json
+yolo_nano_exp2_low_lr,exp2_low_lr,yolo_nano,YOLO Nano,3,2,320,5e-05,,True,Ultralytics auto,cpu,results/logs/yolo_nano_exp2_low_lr.json
+yolo_nano_exp3_img256,exp3_img256,yolo_nano,YOLO Nano,3,2,256,,,True,Ultralytics auto,cpu,results/logs/yolo_nano_exp3_img256.json

@@ -1,0 +1,182 @@
+{
+  "train": {
+    "images": 1000,
+    "present_images": 1000,
+    "missing_images": 0,
+    "missing_image_examples": [],
+    "annotations": 7456,
+    "categories": 6,
+    "class_counts": {
+      "bicycle": 372,
+      "bus": 295,
+      "car": 1788,
+      "motorcycle": 485,
+      "person": 4098,
+      "truck": 418
+    },
+    "objects_per_image": {
+      "min": 1,
+      "mean": 7.456,
+      "median": 5.0,
+      "max": 35
+    },
+    "bbox_area_by_class": {
+      "person": {
+        "min": 7.48,
+        "mean": 8683.843314250855,
+        "median": 1451.9727500000001,
+        "max": 248724.7807
+      },
+      "car": {
+        "min": 12.6594,
+        "mean": 6330.281023210291,
+        "median": 1020.1562,
+        "max": 278560.70139999996
+      },
+      "truck": {
+        "min": 18.042,
+        "mean": 33008.97638014354,
+        "median": 7271.0633,
+        "max": 307200.0
+      },
+      "bus": {
+        "min": 37.7696,
+        "mean": 53755.64431661017,
+        "median": 25852.1648,
+        "max": 366141.0552
+      },
+      "motorcycle": {
+        "min": 18.7904,
+        "mean": 35834.78820680412,
+        "median": 10094.711000000001,
+        "max": 282058.5348
+      },
+      "bicycle": {
+        "min": 17.043000000000003,
+        "mean": 15853.432367204301,
+        "median": 2207.0854499999996,
+        "max": 334512.627
+      }
+    }
+  },
+  "val": {
+    "images": 300,
+    "present_images": 300,
+    "missing_images": 0,
+    "missing_image_examples": [],
+    "annotations": 2053,
+    "categories": 6,
+    "class_counts": {
+      "bicycle": 88,
+      "bus": 102,
+      "car": 581,
+      "motorcycle": 132,
+      "person": 1032,
+      "truck": 118
+    },
+    "objects_per_image": {
+      "min": 1,
+      "mean": 6.843333333333334,
+      "median": 5.0,
+      "max": 38
+    },
+    "bbox_area_by_class": {
+      "person": {
+        "min": 4.761,
+        "mean": 9167.02818614341,
+        "median": 1816.40685,
+        "max": 180458.553
+      },
+      "bus": {
+        "min": 15.406999999999998,
+        "mean": 42917.19044705883,
+        "median": 14528.739399999999,
+        "max": 256718.12279999998
+      },
+      "bicycle": {
+        "min": 85.768,
+        "mean": 16343.133994318183,
+        "median": 4428.90965,
+        "max": 178653.8156
+      },
+      "motorcycle": {
+        "min": 15.323,
+        "mean": 38486.55502878788,
+        "median": 6352.6013,
+        "max": 261641.58299999998
+      },
+      "truck": {
+        "min": 133.496,
+        "mean": 34406.07556271186,
+        "median": 6188.64415,
+        "max": 281357.3952
+      },
+      "car": {
+        "min": 18.625200000000003,
+        "mean": 7512.103807573149,
+        "median": 1209.4918,
+        "max": 299222.4
+      }
+    }
+  },
+  "test": {
+    "images": 300,
+    "present_images": 300,
+    "missing_images": 0,
+    "missing_image_examples": [],
+    "annotations": 2194,
+    "categories": 6,
+    "class_counts": {
+      "bicycle": 82,
+      "bus": 82,
+      "car": 655,
+      "motorcycle": 109,
+      "person": 1112,
+      "truck": 154
+    },
+    "objects_per_image": {
+      "min": 1,
+      "mean": 7.3133333333333335,
+      "median": 5.5,
+      "max": 41
+    },
+    "bbox_area_by_class": {
+      "car": {
+        "min": 22.848,
+        "mean": 6367.446897709923,
+        "median": 919.8672,
+        "max": 284574.968
+      },
+      "bus": {
+        "min": 105.36820000000002,
+        "mean": 55809.17895121951,
+        "median": 20127.3823,
+        "max": 300566.49309999996
+      },
+      "truck": {
+        "min": 102.8016,
+        "mean": 24292.184298051947,
+        "median": 3195.2968499999997,
+        "max": 232032.749
+      },
+      "person": {
+        "min": 12.512500000000001,
+        "mean": 8297.505438489208,
+        "median": 1394.77665,
+        "max": 192835.3434
+      },
+      "motorcycle": {
+        "min": 136.14239999999998,
+        "mean": 33268.65936513762,
+        "median": 10775.1113,
+        "max": 262670.2163
+      },
+      "bicycle": {
+        "min": 61.837199999999996,
+        "mean": 15044.457585365853,
+        "median": 2621.9952000000003,
+        "max": 236407.8052
+      }
+    }
+  }
+}
